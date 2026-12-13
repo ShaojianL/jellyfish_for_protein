@@ -1,0 +1,5 @@
+protein-kmer
+src/*.o
+src/*.d
+__pycache__/
+tests/test_table
